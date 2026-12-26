@@ -1,0 +1,27 @@
+{
+  "name": "magpie-plugin-freeai",
+  "version": "0.1.0",
+  "description": "适用于 Magpie 与 OpenCode 的 FreeAI API Key 认证与模型供应商插件",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "keywords": [
+    "magpie-plugin",
+    "opencode-plugin",
+    "freeai",
+    "ai-gateway"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wilsonp/magpie-plugin-freeai.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
